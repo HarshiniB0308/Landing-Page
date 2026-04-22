@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Jewellery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+  <div class="container nav-content">
+    <h2 class="logo">Jewels</h2>
+
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Collection</a></li>
+      <li><a href="#">Pricing</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button onclick="openCart()" class="cart-btn">🛒 Cart (<span id="cartCount">0</span>)</button>
+      <button class="btn-primary">Shop Now</button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="container hero-content">
+    <div class="hero-text">
+      <h1>Elegant Jewellery That Makes You Feel Truly Special</h1>
+      <p>
+        Discover handcrafted designs that elevate your confidence and complete your look effortlessly.
+      </p>
+      <button class="btn-primary">Shop Collection</button>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d" alt="Jewellery">
+    </div>
+  </div>
+</header>
+
+<!-- PROBLEM + SOLUTION -->
+<section class="section">
+  <div class="container">
+    <h2>Finding Jewellery That Matches Your Style Isn’t Easy</h2>
+    
+    <p>
+      Most jewellery looks mass-produced, loses its shine quickly, or doesn’t reflect your personality.
+      That means you end up spending money on pieces you rarely wear.
+    </p>
+
+    <p>
+      Our jewellery is crafted to stay beautiful, feel unique, and complement your style —
+      so every piece you wear feels meaningful and worth it.
+    </p>
+  </div>
+</section>
+
+<!-- FEATURES (OUTCOMES) -->
+<section class="section light-bg">
+  <div class="container">
+    <h2>What You Experience With Our Jewellery</h2>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Look Effortlessly Elegant</h3>
+        <p>Enhance your appearance instantly without needing heavy styling.</p>
+      </div>
+
+      <div class="card">
+        <h3>Confidence in Every Moment</h3>
+        <p>Feel polished and put-together wherever you go.</p>
+      </div>
+
+      <div class="card">
+        <h3>Long-Lasting Shine</h3>
+        <p>Enjoy jewellery that keeps its beauty over time without fading.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section">
+  <div class="container">
+    <h2>How It Works</h2>
+
+    <div class="grid steps">
+      <div class="card step">
+        <span>1</span>
+        <h3>Choose Your Style</h3>
+        <p>Browse our curated collection and pick what matches you.</p>
+      </div>
+
+      <div class="card step">
+        <span>2</span>
+        <h3>Place Your Order</h3>
+        <p>Secure checkout with fast and easy ordering.</p>
+      </div>
+
+      <div class="card step">
+        <span>3</span>
+        <h3>Shine Confidently</h3>
+        <p>Wear your jewellery and elevate every moment.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section light-bg">
+  <div class="container">
+    <h2>Simple Pricing</h2>
+
+    <div class="grid pricing">
+      <div class="card price-card">
+        <h3>Classic</h3>
+        <p class="price">₹999</p>
+        <p>Perfect for everyday elegance</p>
+        <button class="btn-secondary">Buy Now</button>
+      </div>
+
+      <div class="card price-card featured">
+        <h3>Premium</h3>
+        <p class="price">₹2,499</p>
+        <p>Best for special occasions</p>
+        <button class="btn-primary">Buy Now</button>
+      </div>
+
+      <div class="card price-card">
+        <h3>Luxury</h3>
+        <p class="price">₹5,999</p>
+        <p>Exclusive statement pieces</p>
+        <button class="btn-secondary">Buy Now</button>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <h2>Explore Our Collection</h2>
+
+    <!-- FILTER BUTTONS -->
+    <div class="filters">
+      <button onclick="filterProducts('all')">All</button>
+      <button onclick="filterProducts('rings')">Rings</button>
+      <button onclick="filterProducts('necklace')">Necklace</button>
+      <button onclick="filterProducts('earrings')">Earrings</button>
+    </div>
+
+    <!-- PRODUCTS -->
+    <div class="grid" id="productGrid">
+
+      <div class="card product" data-category="rings">
+        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e">
+        <h3>Gold Ring</h3>
+      </div>
+
+      <div class="card product" data-category="necklace">
+        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f">
+        <h3>Diamond Necklace</h3>
+      </div>
+
+      <div class="card product" data-category="earrings">
+        <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638">
+        <h3>Elegant Earrings</h3>
+      </div>
+
+      <div class="card product" data-category="rings">
+        <img src="https://images.unsplash.com/photo-1588444650733-d52c7c3c44b4">
+        <h3>Luxury Ring</h3>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <h2>What Our Customers Say</h2>
+
+    <div class="grid">
+      <div class="card">
+        <p>"Absolutely stunning quality. I get compliments every time!"</p>
+        <h4>- Priya S.</h4>
+      </div>
+
+      <div class="card">
+        <p>"Looks premium and lasts long. Worth every rupee."</p>
+        <h4>- Ankit R.</h4>
+      </div>
+
+      <div class="card">
+        <p>"Perfect gift! Packaging and product both are amazing."</p>
+        <h4>- Neha K.</h4>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section light-bg">
+  <div class="container">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq">
+      <div class="faq-item">
+        <h3>Will the jewellery lose its shine?</h3>
+        <p>No, our products are crafted with high-quality materials designed to last.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Is it safe to order online?</h3>
+        <p>Yes, we use secure payment systems and encrypted checkout.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Can I return the product?</h3>
+        <p>We offer a 7-day hassle-free return policy.</p>
+      </div>
+    </div>
+
+    <!-- SECURITY BADGES -->
+    <div class="badges">
+      <span>🔒 Secure Payments</span>
+      <span>✅ Certified Quality</span>
+      <span>↩ Easy Returns</span>
+    </div>
+
+    <!-- GUARANTEE -->
+    <p class="guarantee">
+      100% Satisfaction Guarantee — or your money back.
+    </p>
+  </div>
+</section>
+<section class="section">
+  <div class="container final-cta">
+    <h2>Ready to Elevate Your Style?</h2>
+    <p>Join thousands who trust our jewellery to feel confident and elegant.</p>
+
+    <div class="cta-buttons">
+      <button class="btn-primary">Get Started</button>
+      <button class="btn-secondary">Start Free Trial</button>
+      <button class="btn-secondary">Book a Demo</button>
+    </div>
+  </div>
+</section>
+
+<div id="cartModal" class="cart-modal">
+  <div class="cart-content">
+    <h2>Your Cart</h2>
+    <ul id="cartItems"></ul>
+    <p>Total: ₹<span id="cartTotal">0</span></p>
+    <button onclick="checkout()" class="btn-primary">Checkout</button>
+    <button onclick="closeCart()">Close</button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-content">
+    
+    <div>
+      <h3>Contact</h3>
+      <p>Email: support@jewellery.com</p>
+      <p>Phone: +91 9876543210</p>
+    </div>
+
+    <div>
+      <h3>Legal</h3>
+      <p><a href="#">Privacy Policy</a></p>
+      <p><a href="#">Terms & Conditions</a></p>
+    </div>
+
+  </div>
+
+  <p class="copyright">© 2026 Jewellery Brand. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
